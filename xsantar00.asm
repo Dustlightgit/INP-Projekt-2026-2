@@ -1,11 +1,3 @@
-.data
-msg:
-  .asciiz "azazelabzula"
-
-result:
-  .zero 128
-
-.text
 main:
   la   t0, msg          # ukazatel na vstupni retezec
   la   t1, result       # ukazatel na vystupni buffer
@@ -48,3 +40,9 @@ store:
 
 end:
   nop
+
+msg:
+  .asciiz "azazelabzula"
+
+result:
+  .zero 128
