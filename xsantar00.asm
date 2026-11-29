@@ -32,6 +32,7 @@ store:
 end:
   nop
 
+# Skelet
 msg:
   .asciiz "azazelabzula"
 
