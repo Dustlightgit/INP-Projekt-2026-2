@@ -9,8 +9,8 @@ RISC-V\
 ## Cíl projektu
 
 Vyzkoušet si programování v assembleru RISC-V a pomocí simulátoru
-(RISC-V Simulator) sledovat vliv různých implementací na počet
-vykonaných instrukcí, počet cyklů a IPC.
+([RISC-V Simulator](https://sc-nas.fit.vutbr.cz:11443)) sledovat vliv různých implementací na počet
+vykonaných instrukcí, počet cyklů a IPC. Link na [Github repo](https://github.com/Sekky61/riscv-sim)
 
 ## Implementace šifry
 
